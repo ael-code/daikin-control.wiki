@@ -11,7 +11,7 @@ Uri                | GET | POST | desc
 /common/set_remote_method | | X | Set information on the polling system (reduce remote time update ??)
 /aircon/get_model_info | X | | Provides model informarion
 /aircon/get_control_info | X | | Main Uri to request all current status parameters
-/aircon/set_control_info | X | X | Main Uri to set status parameters (control almost all)
+/aircon/[set_control_info](set_control_info) | X | X | Main Uri to set status parameters (control almost all)
 /aircon/get_sensor_info | X | | Provides information on sensors (temperatures, humidity, power consumption)
 /aircon/get_timer  | X | | ?
 /aircon/set_timer  | | X | ?
